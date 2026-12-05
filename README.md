@@ -1,16 +1,21 @@
-## Hi there 👋
+# Carso Leong
 
-<!--
-**carso/carso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior IT Professional | Solution Architecture | Technical Leadership | AI & Automation**
 
-Here are some ideas to get you started:
+IT professional with 20+ years of experience in enterprise software development, system architecture, application modernisation and technical leadership.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of Expertise
+- Enterprise Solution Architecture
+- C# / .NET / REST APIs
+- Cloud Infrastructure & DevOps
+- Database & System Integration
+- AI-assisted Software Engineering
+- Agent Orchestration & Workflow Automation
+
+### Current Focus
+Building **ACE (Agent Context Engine)** — an intelligence layer that helps AI coding agents understand software repositories, dependencies and change impact.
+
+### Technology
+C# · .NET · SQL Server · PostgreSQL · Next.js · Docker · AWS · Azure · MCP · AI Agents
+
+[LinkedIn](https://my.linkedin.com/in/carso-leong-9900905b) · [GitHub](https://github.com/carso)
