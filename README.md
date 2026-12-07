@@ -1,6 +1,6 @@
 # Carso Leong
 
-**Senior IT Professional | Solution Architecture | Technical Leadership | AI & Automation**
+**FDE | Solution Architecture | Technical Leadership | AI & Automation**
 
 IT professional with 20+ years of experience in enterprise software development, system architecture, application modernisation and technical leadership.
 
